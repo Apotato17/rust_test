@@ -1,0 +1,5 @@
+# Rust-byggefiler
+target/
+
+# Stor bakgrunnsfil (11 MB) som koden ikke bruker
+/test_2/desktop.png
